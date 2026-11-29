@@ -1,0 +1,18 @@
+{
+  "repository_id": 1476350423,
+  "tag_name": "v1.4.3",
+  "html_url": "https://github.com/a16358648-hub/Frame/releases/tag/v1.4.3",
+  "body": "- 修复下载仓库更名后，检测更新误报「无法连接 GitHub」的问题。\n- 区分暂未发布、接口限流和网络连接失败，并为安装包提供两种官方 GitHub 下载入口。\n- 更新安装包仍会校验版本、大小和 SHA-256，并覆盖原安装目录。",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+    {
+      "id": 807488412,
+      "name": "Frame-Setup-1.4.3-x64.exe",
+      "state": "uploaded",
+      "size": 18692082,
+      "digest": "sha256:e69d6303db16fe2b4bd4c429ee1bd31382f8f5fafc4c7c8b1441f2046de0081d",
+      "browser_download_url": "https://github.com/a16358648-hub/Frame/releases/download/v1.4.3/Frame-Setup-1.4.3-x64.exe"
+    }
+  ]
+}
