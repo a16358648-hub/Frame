@@ -2,16 +2,16 @@
   "repository_id": 1476350423,
   "tag_name": "v1.4.4",
   "html_url": "https://github.com/a16358648-hub/Frame/releases/tag/v1.4.4",
-  "body": "- 仓库更名后仍可检测更新。\n- GitHub API 限流或连接失败时，改用同一仓库的备用更新清单。\n- 更新安装包仍会校验版本、大小和 SHA-256，并覆盖原安装目录。\r\n- 安装后的应用名为 Frame.exe，桌面快捷方式名为 Frame。覆盖安装时会迁移旧快捷方式。",
+  "body": "- Windows 已安装程序列表显示「Frame」，发布者为「米笠吃火锅」。\n- 安装后的程序名为 Frame.exe，桌面快捷方式名为 Frame。\n- 保留原安装目录更新、备用更新清单和 SHA-256 校验。",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
-      "id": 807679179,
+      "id": 808045346,
       "name": "Frame-Setup-1.4.4-x64.exe",
       "state": "uploaded",
-      "size": 18691280,
-      "digest": "sha256:869894eaa624a31da748f91a46bd8fd99fa105764dbd318713792d70f3a5ccd5",
+      "size": 18692822,
+      "digest": "sha256:ecfc0dd1888ff4f2236898e86e158413aa0f73da83e6641ba1193f86a6ff5b0f",
       "browser_download_url": "https://github.com/a16358648-hub/Frame/releases/download/v1.4.4/Frame-Setup-1.4.4-x64.exe"
     }
   ]
