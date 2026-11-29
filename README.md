@@ -1,6 +1,6 @@
 # Frame
 
-Frame 是一款用于产品评审与图稿标注的 Windows 桌面画板。
+Frame 是一款用于产品评审与图稿标注的 Windows 矢量画板。
 
 [下载 Windows x64 安装包](https://github.com/a16358648-hub/Frame-Releases/releases)
 
